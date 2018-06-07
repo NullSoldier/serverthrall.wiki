@@ -1,6 +1,6 @@
-* Home
-* Installing and settings up ServerThrall
-* How To...
+* # [Home](Home.google.com)
+* ## Installing and settings up ServerThrall
+* ### How To...
   * How to set up ThrallBrowser
   * How to get a live map of all players
 * Plugins
