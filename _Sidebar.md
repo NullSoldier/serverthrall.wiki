@@ -1,4 +1,4 @@
-* [[Home|]]
+* [[Home]]
 * [[Installation and Setup|Setup Serverthrall]]
 * [[Development Roadmap|Development Roadmap]]
 
