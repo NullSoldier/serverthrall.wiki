@@ -1,3 +1,5 @@
+Checks for updates and updates the server automatically
+
 | **ServerUpdater** | | |
 | --- | --- | --- |
 | enabled | true | Set to true or false to prevent this plugin from running |
