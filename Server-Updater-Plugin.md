@@ -1,0 +1,7 @@
+| **ServerUpdater** | | |
+| --- | --- | --- |
+| enabled | true | Set to true or false to prevent this plugin from running |
+| discord_warning_message | | |
+| discord_restart_message | | |
+| rcon_warning_message | | |
+| rcon_restart_message | | |
