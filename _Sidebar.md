@@ -1,6 +1,6 @@
-* [Home]()
-* [Installation and Setup]()
-* [Development Roadmap](https://github.com/NullSoldier/serverthrall/wiki/Development-Roadmap)
+* [Home](https://github.com/NullSoldier/serverthrall/wiki)
+* [Installation and Setup](https://github.com/NullSoldier/serverthrall/wiki/install)
+* [Development Roadmap](https://github.com/NullSoldier/serverthrall/wiki/roadmap)
 
 **How to...**
   * [Setup your page on Thrallbrowser](https://github.com/NullSoldier/serverthrall/wiki/thrallbrowser)
