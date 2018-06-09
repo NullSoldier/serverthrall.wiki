@@ -4,7 +4,7 @@
 
 **How to...**
   * [[Setup your page on Thrallbrowser|Thrallbrowser]]
-  * [[View a live map of all player locations|Ginfo Integration]]
+  * [[View a live map of all player locations using Ginfo|Ginfo Integration]]
   * [[Update the server when updates come out|Server Updater Plugin]]
   * [[Set up scheduled restarts with warnings|Server Restarter Plugin]]
   * [[Notify admins when server is down|Deadmansnitch Plugin]]
