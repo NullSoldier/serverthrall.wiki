@@ -1,3 +1,5 @@
+Records the percentage of time the server has been online. If the server thrall is closed, this counts against the uptime percentage.
+
 | **UptimeTracker** | | |
 | --- | --- | --- |
 | enabled | true | Set to true or false to prevent this plugin from running |
