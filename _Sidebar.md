@@ -13,7 +13,7 @@
   * [DownRecovery](https://github.com/NullSoldier/serverthrall/wiki/plugin-downrecovery)
   * [ServerUpdater](https://github.com/NullSoldier/serverthrall/wiki/plugin-serverupdater)
   * [ServerRestarter](https://github.com/NullSoldier/serverthrall/wiki/plugin-serverrestarter)
-  * [ServerRestarter](https://github.com/NullSoldier/serverthrall/wiki/plugin-serverconfig)
+  * [ServerConfig](https://github.com/NullSoldier/serverthrall/wiki/plugin-serverconfig)
   * [UptimeTracker](https://github.com/NullSoldier/serverthrall/wiki/plugin-uptimetracker)
   * [ApiUploader](https://github.com/NullSoldier/serverthrall/wiki/plugin-apiuploader)
   * [DeadManSnitch](https://github.com/NullSoldier/serverthrall/wiki/plugin-deadmansnitch)
