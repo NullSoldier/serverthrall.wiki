@@ -19,4 +19,4 @@
   * [[DeadManSnitch|Deadmansnitch Plugin]]
   * [[RestartManager|RestartManager Plugin]]
   * [[Discord|Discord Plugin]]
-  * [[RemoteConsole|RCON Plugin]]
+  * [[RCON|RCON Plugin]]
