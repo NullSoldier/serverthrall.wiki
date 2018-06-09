@@ -1,3 +1,5 @@
+Uploads your server data to serverthrallapi so you can see your data online. If your **server_id** was `2`, you would access your servers characters at this URL: https://thrallbrowser.com/server/2/characters and you can fetch your REST API data at https://serverthrallapi.herokuapp.com/api/2/characters
+
 | **ApiUploader** | | |
 | --- | --- | --- |
 | enabled | true | Set to true or false to prevent this plugin from running |
