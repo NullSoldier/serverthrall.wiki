@@ -1,3 +1,5 @@
+Will restart the server at defined intervals, and sends out a warning to RCON and Discord
+
 | **ServerRestarter** | | |
 | --- | --- | --- |
 | enabled | true | Set to true or false to prevent this plugin from running |
