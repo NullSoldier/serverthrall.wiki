@@ -1,3 +1,5 @@
+Makes sure notifications are sent out during restarts and the waiting period for a restart is respected. Used by other plugins.
+
 | **RestartManager** | | |
 | --- | --- | --- |
 | warning_minutes | 5 | How many minutes to give players before restarting |
