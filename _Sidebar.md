@@ -10,7 +10,7 @@
   * [[Set up scheduled restarts with warnings|Server Restarter Plugin]]
   * [[Notify admins when server is down|Deadmansnitch Plugin]]
 
-**Plugins**
+**Plugin Documentation**
   * [[DownRecovery|Down Recovery Plugin]]
   * [[ServerUpdater|Server Updater Plugin]]
   * [[ServerRestarter|Server Restarter Plugin]]
