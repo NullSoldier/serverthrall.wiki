@@ -14,7 +14,7 @@
   * [[DownRecovery|Down Recovery Plugin]]
   * [[ServerUpdater|Server Updater Plugin]]
   * [[ServerRestarter|Server Restarter Plugin]]
-  * [[ServerSettings|Server Config Plugin]]
+  * [[ServerConfig|Server Config Plugin]]
   * [[UptimeTracker|Uptime Tracker Plugin]]
   * [[ApiUploader|Api Uploader Plugin]]
   * [[DeadManSnitch|Deadmansnitch Plugin]]
