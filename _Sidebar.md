@@ -22,3 +22,4 @@
   * [[Discord|Discord Plugin]]
   * [[RCON|RCON Plugin]]
   * [[PeriodicMessage|PeriodicMessage]]
+  * [[RunScripts|RunScripts]]
