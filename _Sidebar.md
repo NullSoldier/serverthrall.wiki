@@ -9,6 +9,7 @@
   * [[Update the server when updates come out|Server Updater Plugin]]
   * [[Set up scheduled restarts with warnings|Server Restarter Plugin]]
   * [[Notify admins when server is down|Deadmansnitch Plugin]]
+  * [[Change the language ServerThrall uses|ConfigureLanguage]]
 
 **Plugin Documentation**
   * [[DownRecovery|Down Recovery Plugin]]
