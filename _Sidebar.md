@@ -1,6 +1,6 @@
 * [[Home]]
 * [[Installation and Setup|Setup Serverthrall]]
-* [[Updating ServerThrall to a newer version|Update Serverthrall]]
+* [[Updating ServerThrall|Update Serverthrall]]
 * [[Development Roadmap|Development Roadmap]]
 
 **How to...**
