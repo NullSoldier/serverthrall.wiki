@@ -1,4 +1,4 @@
-If you are installing Serverthrall for an existing server that you are already running, follow these instructions instead: [Install on an existing server](#install-existing). If you have any issues, ask for help in our discord [https://discord.gg/5dK2TdN](https://discord.gg/5dK2TdN)
+If you are installing Serverthrall for an existing server that you are already running, follow these instructions instead: [Install on an existing server](#install-on-an-existing-server). If you have any issues, ask for help in our discord [https://discord.gg/5dK2TdN](https://discord.gg/5dK2TdN)
 
 ### Installation
 1. [Download ServerThrall](https://github.com/NullSoldier/serverthrall/releases/download/v2.1.7/serverthrall.2.1.7.zip)
@@ -22,5 +22,4 @@ multihome=10.8.3.92
 ```
 
 ### Install on an existing server
-((#install-existing))
 ...
