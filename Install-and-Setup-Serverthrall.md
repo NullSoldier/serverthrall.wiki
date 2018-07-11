@@ -12,9 +12,9 @@ At this point, if your server is hosted on the computer you want to play on, you
 
 After you get your server setup, and you can join it. You should start enabling some ServerThrall features!
 
- * Enable your servers website on [thrallbrowser.com](thrallbrowser.com)
- * Notify your players in game of restarts
- * Setup discord notifications for your server
+ * [[Enable your servers website on thrallbrowser.com|thrallbrowser]]
+ * [[Notify your players in game of restarts|send-restart-notifications]]
+ * [[Setup discord notifications for your server|discord-plugin]]
 
 ### Forwarding Ports and Multihome
 
