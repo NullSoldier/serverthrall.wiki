@@ -4,7 +4,7 @@
 * [[Development Roadmap|Development Roadmap]]
 
 **How to...**
-  * [[Setup your page on Thrallbrowser|Thrallbrowser]]
+  * [[Setup your server for Thrallbrowser|Thrallbrowser]]
   * [[View a live map of all player locations using Ginfo|Ginfo Integration]]
   * [[Update the server when updates come out|Server Updater Plugin]]
   * [[Set up scheduled restarts with warnings|Server Restarter Plugin]]
