@@ -7,7 +7,6 @@
 **How to...**
   * [[Setup your server for Thrallbrowser|Thrallbrowser]]
   * [[View a live map of all player locations using Ginfo|Ginfo Integration]]
-  * [[Update the server when updates come out|Server Updater Plugin]]
   * [[Send notifications before restarting|Setup Restart Notifications]]
   * [[Schedule restarts|Server Restarter Plugin]]
   * [[Installing mods|Installing Mods]]
