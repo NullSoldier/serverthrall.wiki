@@ -8,6 +8,8 @@
   * [[View a live map of all player locations using Ginfo|Ginfo Integration]]
   * [[Update the server when updates come out|Server Updater Plugin]]
   * [[Set up scheduled restarts with warnings|Server Restarter Plugin]]
+  * [[Installing mods|Installing Mods]]
+  * [[Setup two servers on the same computer]]
   * [[Notify admins when server is down|Deadmansnitch Plugin]]
   * [[Change the language ServerThrall uses|ConfigureLanguage]]
 
