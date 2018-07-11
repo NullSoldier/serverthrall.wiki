@@ -8,7 +8,7 @@
   * [[Setup your server for Thrallbrowser|Thrallbrowser]]
   * [[View a live map of all player locations using Ginfo|Ginfo Integration]]
   * [[Update the server when updates come out|Server Updater Plugin]]
-  * [[Send notifications before restarting|setup-restart-notifications]]
+  * [[Send notifications before restarting|Setup-Restart-Notifications]]
   * [[Set up scheduled restarts with warnings|Server Restarter Plugin]]
   * [[Installing mods|Installing Mods]]
   * [[Setup two servers on the same computer]]
