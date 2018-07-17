@@ -1,6 +1,6 @@
 Checks for updates and updates the server automatically
 
-| **ServerUpdater** | | |
+| Name | Example | Description |
 | --- | --- | --- |
 | enabled | true | Set to true or false to prevent this plugin from running |
 | discord_warning_message | | |
