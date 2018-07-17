@@ -13,8 +13,9 @@ Makes sure notifications are sent out during restarts and the waiting period for
 ```ini
 [Discord]
 enabled = true
-warning_minutes=10,5,1
-DownRecovery = https://discordapp.com/api/webhooks/...
-ServerUpdater = https://discordapp.com/api/webhooks/...
-stale_message_seconds = 2
+warning_minutes = 10,5,1
+warning_send_discord = true
+warning_send_rcon = true
+restart_send_discord = true
+restart_send_rcon = true
 ```
