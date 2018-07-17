@@ -1,6 +1,6 @@
 Makes sure notifications are sent out during restarts and the waiting period for a restart is respected. Used by other plugins.
 
-| **RestartManager** | | |
+| Name | Example | Description |
 | --- | --- | --- |
 | warning_minutes | 5 | How many minutes before restarting to warn players |
 | warning_send_discord | true | Warn discord that a restart is coming soon|
