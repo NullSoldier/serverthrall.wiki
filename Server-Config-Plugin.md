@@ -1,6 +1,6 @@
 Allows you to configure common server settings from your server thrall config. If the config differs from expected, the config will be edited and the server restarted.
 
-| **ServerConfig** | | |
+| Name | Example | Description |
 | --- | --- | --- |
 | enabled | true | Set to `true` or `false` to prevent this plugin from running |
 | ServerName | My Server | Sets the name that will be displayed in the server list. |
