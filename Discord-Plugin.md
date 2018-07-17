@@ -1,6 +1,6 @@
 Sends message to discord via webhooks.
 
-| **Discord** | | |
+| Name | Example | Description |
 | --- | --- | --- |
 | enabled | true | Set to true or false to prevent this plugin from running |
 | ServerRestarter | | A webhook URL for the ServerRestarter plugin to send messages on. |
