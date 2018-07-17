@@ -10,7 +10,7 @@ https://deadmanssnitch.com Emails you when your server is down. You can sign up 
 
 ### Example Config
 ```ini
-[Discord]
+[DeadManSnitch]
 enabled = true
 snitch_url = https://nosnch.in...
 ```
