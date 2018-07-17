@@ -15,6 +15,7 @@
   * [[Change the language ServerThrall uses|ConfigureLanguage]]
 
 **Plugin Documentation**
+  * [[ServerThrall|ServerThrall Config]]
   * [[DownRecovery|Down Recovery Plugin]]
   * [[ServerUpdater|Server Updater Plugin]]
   * [[ServerRestarter|Server Restarter Plugin]]
