@@ -4,18 +4,18 @@ This plugin is used by other plugins to send messages to discord. This is where 
 | Name | Example | Description |
 | --- | --- | --- |
 | enabled | true | Set to true or false to prevent this plugin from running |
-| ServerRestarter | | A webhook URL for the ServerRestarter plugin to send messages on. |
-| DownRecovery | | A webhook URL for the DownRecovery plugin to send messages on. |
-| ServerUpdater | | A webhook URL for the ServerUpdater plugin to send messages on. |
-| stale_message_seconds | | Don't retry failed message on the webhook that are older than this time in seconds. |
-| force_test_discord | | Send a test message to every hook to test if it works. |
+| stale_message_seconds | 2 | Don't retry failed message on the webhook that are older than this time in seconds. |
+| force_test_discord | false | If true, send a test message to every hook to test if it works. |
+| ServerRestarter | https://discordapp.com/api/webhooks/... | A webhook URL for the ServerRestarter plugin to send messages on. |
+| DownRecovery | https://discordapp.com/api/webhooks/... | A webhook URL for the DownRecovery plugin to send messages on. |
+| ServerUpdater | https://discordapp.com/api/webhooks/... | A webhook URL for the ServerUpdater plugin to send messages on. |
 
 ### Example Config
 ```ini
 [Discord]
 enabled = true
-ServerRestarter = https://discordapp.com/api/webhooks/917...
-DownRecovery = https://discordapp.com/api/webhooks/917...
-ServerUpdater = https://discordapp.com/api/webhooks/441...
+ServerRestarter = https://discordapp.com/api/webhooks/...
+DownRecovery = https://discordapp.com/api/webhooks/...
+ServerUpdater = https://discordapp.com/api/webhooks/...
 stale_message_seconds = 2
 ```
