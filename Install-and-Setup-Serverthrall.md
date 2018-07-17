@@ -24,7 +24,7 @@ If you are hosting on your own network, you'll need to forward ports. The defaul
 
 In most other cases, you will not need it unless you are a networking power user. If you need to override it manually, you can do so by adding this to your [ServerThrall] section of serverthrall.config like so...
 
-```
+```ini
 [ServerThrall]
 multihome=10.8.3.92
 ```
