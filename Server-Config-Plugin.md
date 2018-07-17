@@ -1,5 +1,6 @@
 Allows you to configure common server settings from your server thrall config. If the config differs from expected, the config will be edited and the server restarted.
 
+### Configuration
 | Name | Example | Description |
 | --- | --- | --- |
 | enabled | true | Set to `true` or `false` to prevent this plugin from running |
@@ -14,3 +15,17 @@ Allows you to configure common server settings from your server thrall config. I
 | ServerCommunity | 1 | Sets the server's play style (0=None, 1=Purist, 2=Relaxed, 3=Hard Core, 4=Role Playing, 5=Experimental) |
 | PVPEnabled | True | Enables/disables PvP on the server. |
 | NetServerMaxTickRate | 30 | Sets the maximum tick rate (update rate) for the server. |
+
+### Example Config
+```ini
+[ServerConfig]
+enabled = true
+ServerName = "Test Server"
+AdminPassword = ilovefruit
+QueryPort = 27015
+Port = 7777
+RconEnabled = 1
+RconPassword = ilovefruit
+RconPort = 25575
+RconMaxKarma = 60
+```
