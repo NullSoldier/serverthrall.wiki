@@ -2,7 +2,7 @@ https://deadmanssnitch.com Emails you when your server is down. You can sign up 
 
 ![](http://i.imgur.com/FDR3fnd.png)
 
-###Configuration
+### Configuration
 | Name | Example | Description |
 | --- | --- | --- |
 | enabled | true | Set to true or false to prevent this plugin from running |
