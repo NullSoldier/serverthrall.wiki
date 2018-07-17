@@ -14,6 +14,6 @@ Server Thrall is a python based dedicated server toolbox. It's not a GUI to mana
  * [[View a live map of all your players using GINFO|Ginfo-Integration]]
  * [[Schedule automatic restarts|Server-Restarter-Plugin]]
  * [[Install mods into your server|Installing-Mods]]
- * [[Notify servers when the server is down|Deadmansnitch-Plugin]]
+ * [[Notify you when the server is down|Deadmansnitch-Plugin]]
  * [[Change the language ServerThrall uses|ConfigureLanguage]]
  * [[Setup two servers on the same computer|Setup-two-servers-on-the-same-computer]]
