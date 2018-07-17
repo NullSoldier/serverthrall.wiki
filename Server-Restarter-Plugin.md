@@ -1,5 +1,6 @@
 Will restart the server at defined intervals, and sends out a warning to RCON and Discord
 
+### Configuration
 | Name | Example | Description |
 | --- | --- | --- |
 | enabled | true | Set to true or false to prevent this plugin from running |
@@ -8,3 +9,11 @@ Will restart the server at defined intervals, and sends out a warning to RCON an
 | discord_restart_message | | |
 | rcon_warning_message | | |
 | rcon_restart_message | | |
+
+### Example Config
+```ini
+[ServerRestarter]
+enabled = true
+restart_times = 2:56,1:00,4:00,9:00,16:00,20:00
+force_restart_on_launch = false
+```
