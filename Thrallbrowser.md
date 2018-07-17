@@ -1,0 +1,1 @@
+If you use the ApiUploader plugin, you should see your server at http://thrallbrowser.com and can browse your server info and give a nice live website to your players.
