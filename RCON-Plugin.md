@@ -2,4 +2,4 @@ Sends messages and commands to a conan exiles server via the RCON protocol. This
 
 | Name | Example | Description |
 | --- | --- | --- |
-| enabled | true | Set to true or false to prevent this plugin from running |
+| enabled | true | Set to true to allow other plugins to send messages using the RCON protocol |
