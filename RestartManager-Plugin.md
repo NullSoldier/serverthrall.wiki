@@ -2,8 +2,8 @@ Makes sure notifications are sent out during restarts and the waiting period for
 
 | **RestartManager** | | |
 | --- | --- | --- |
-| warning_minutes | 5 | How many minutes to give players before restarting |
-| warning_send_discord | true | Warn discord that a restart is coming |
-| warning_send_rcon | true | Warn players in game that a restart is coming |
-| restart_send_discord | true | Message discord that a restart is happening |
-| restart_send_rcon | true | Message players in game why they are being disconnected |
+| warning_minutes | 5 | How many minutes before restarting to warn players |
+| warning_send_discord | true | Warn discord that a restart is coming soon|
+| warning_send_rcon | true | If *true*, warn players in game that a restart is coming soon |
+| restart_send_discord | true | If *true*, message discord that a restart is currently occuring |
+| restart_send_rcon | true | If *true*, message players in game why they are being disconnected |
