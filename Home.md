@@ -3,7 +3,6 @@
 Server Thrall is a python based dedicated server toolbox. It's not a GUI to manage your server. It adds new features to the dedicated server that are not previously supported.
 
 ### Quickstart
-* [Download the latest zipped release here](https://github.com/NullSoldier/serverthrall/releases/latest)
 * [[Install and Setup Serverthrall]]
 * [[Check out some Common Issues|Common Issues]]
 
