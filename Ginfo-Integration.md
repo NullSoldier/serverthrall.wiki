@@ -1,6 +1,6 @@
 Ginfo Integration allows you to track the position of players on your server in real time on the [Ginfo Map](https://conanexiles.ginfo.gg)
 
-<img src="https://i.imgur.com/nN5SmqJ.jpg" width="50%" />
+<img src="https://i.imgur.com/nN5SmqJ.jpg" width="65%" />
 
 ### Set up the Integration
 1. You'll need to be the admin of a ginfo group
