@@ -4,6 +4,7 @@ Server Thrall is a python based dedicated server toolbox. It's not a GUI to mana
 
 ### Quickstart
 * [[Install and Setup Serverthrall]]
+* [[Primer on using ServerThrall|Using-Serverthrall]]
 * [[Check out some Common Issues|Common Issues]]
 
 ### How To...
