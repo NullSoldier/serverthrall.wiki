@@ -1,6 +1,7 @@
-ServerThrall supports different languages for the default restart messages that go out, as well as the different message template items you can use to customize those messages. Below are the languages we support. If you would like to add a new language, contact us and help us provide translations!
+ServerThrall supports a few languages for the messages that are sent to Discord and RCON. If you customize your restart messages, and use templates like $timeunit, those are also translated as well.
 
-**Supported Languages**
+Below are the languages we support. If you would like to add a new language, contact us and help us provide translations!
+
 * English **en**
 * Spanish **es**
 * French **fr**
