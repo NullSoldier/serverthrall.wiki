@@ -12,7 +12,7 @@ enabled = true
 ```
 
 ### Enable RCON in your server
-The Conan Exiles dedicated server does not have RCON enabled by default. You can tell ServerThrall to enable it for you very easily using the ServerConfig plugin. Just stick this in your serverthrall.config file to enable it. Make sure to restart your server for this to take affect.
+The Conan Exiles dedicated server does not have RCON enabled by default. You can tell ServerThrall to enable it for you very easily using the ServerConfig plugin. Just stick this in your ServerConfig section of serverthrall.config file to enable it. Make sure to restart your server for this to take affect.
 
 ```ini
 [ServerConfig]
