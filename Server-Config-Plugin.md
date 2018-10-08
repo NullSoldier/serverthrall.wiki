@@ -15,6 +15,19 @@ Allows you to configure common server settings from your server thrall config. I
 | ServerCommunity | 1 | Sets the server's play style (0=None, 1=Purist, 2=Relaxed, 3=Hard Core, 4=Role Playing, 5=Experimental) |
 | PVPEnabled | True | Enables/disables PvP on the server. |
 | NetServerMaxTickRate | 30 | Sets the maximum tick rate (update rate) for the server. |
+| BuildingPreloadRadius | | |
+| MaxBuildingDecayTime | | |
+| MaxDecayTimeToAutoDemolish | | |
+| PlayerOfflineThirstMultiplier | | |
+| PlayerOfflineHungerMultiplier | | |
+| LogoutCharactersRemainInTheWorld | | |
+| RconEnabled | | |
+| RconPassword | | |
+| RconPort | | |
+| RconEnabled | | |
+| RconMaxKarma | | |
+| KickAFKPercentage | | |
+| KickAFKTime | | |
 
 ### Example Config
 ```ini
