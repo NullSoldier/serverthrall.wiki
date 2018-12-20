@@ -15,7 +15,7 @@ All the functionality in ServerThrall are included in different plugins. These p
 [ServerConfig]
 enabled = true
 ServerName = Best Server Ever
-AdminPassword > = ilovefruit
+AdminPassword = ilovefruit
 ```
 
 Imagine that this is inside your serverthrall.config file. The `[ServerSettings] tells serverthrall that the options after it belong to the ServerSettings plugin. The configuration options for each plugin, are determined by that plugin. Every plugin however, has the `enabled` option which enables that plugin. If enabled is false, that plugin will not run.
