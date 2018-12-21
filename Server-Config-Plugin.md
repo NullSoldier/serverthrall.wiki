@@ -20,6 +20,10 @@ Allows you to configure common server settings from your server thrall config. I
 | MaxDecayTimeToAutoDemolish | | |
 | PlayerOfflineThirstMultiplier | | |
 | PlayerOfflineHungerMultiplier | | |
+| PlayerIdleThirstMultiplier | | |
+| PlayerIdleHungerMultiplier | | |
+| PlayerActiveThirstMultiplier | | |
+| PlayerActiveHungerMultiplier | | |
 | LogoutCharactersRemainInTheWorld | | |
 | RconEnabled | | |
 | RconPassword | | |
