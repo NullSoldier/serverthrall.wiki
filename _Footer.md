@@ -1,1 +1,1 @@
-Questions? Ask in [discord](https://discord.gg/5dK2TdN)
+Questions? Ask in our [Discord](https://discord.gg/5dK2TdN)
