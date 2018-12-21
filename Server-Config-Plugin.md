@@ -18,20 +18,20 @@ Allows you to configure common server settings from your server thrall config. I
 | BuildingPreloadRadius | | |
 | MaxBuildingDecayTime | | |
 | MaxDecayTimeToAutoDemolish | | |
-| PlayerOfflineThirstMultiplier | | |
-| PlayerOfflineHungerMultiplier | | |
-| PlayerIdleThirstMultiplier | | |
-| PlayerIdleHungerMultiplier | | |
-| PlayerActiveThirstMultiplier | | |
-| PlayerActiveHungerMultiplier | | |
-| LogoutCharactersRemainInTheWorld | | |
+| PlayerOfflineThirstMultiplier | 0.0 | |
+| PlayerOfflineHungerMultiplier | 0.0 | |
+| PlayerIdleThirstMultiplier | 0.2 | |
+| PlayerIdleHungerMultiplier | 0.2 | |
+| PlayerActiveThirstMultiplier | 1.0 | |
+| PlayerActiveHungerMultiplier | 1.0 | |
+| LogoutCharactersRemainInTheWorld | True | |
 | RconEnabled | | |
 | RconPassword | | |
 | RconPort | | |
 | RconEnabled | | |
 | RconMaxKarma | | |
-| KickAFKPercentage | | |
-| KickAFKTime | | |
+| KickAFKPercentage | 80 | The percentage of the server that must be full to start kicking people after KickAFKTime. |
+| KickAFKTime | 2700 | Once the server is KickAFKPercentage full, kick players after this many seconds of inactivity |
 
 ### Example Config
 ```ini
