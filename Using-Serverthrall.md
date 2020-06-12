@@ -18,7 +18,7 @@ ServerName = Best Server Ever
 AdminPassword = ilovefruit
 ```
 
-Imagine that this is inside your serverthrall.config file. The `[ServerSettings]` tells serverthrall that the options after it belong to the ServerSettings plugin. The configuration options for each plugin, are determined by that plugin. Every plugin however, has the `enabled` option which enables that plugin. If enabled is false, that plugin will not run.
+Imagine that this is inside your serverthrall.config file. The `[ServerConfig]` tells serverthrall that the options after it belong to the ServerConfig plugin. The configuration options for each plugin, are determined by that plugin. Every plugin however, has the `enabled` option which enables that plugin. If enabled is false, that plugin will not run.
 
 **_Note_**: As a side note, some plugins depend on other plugins. For instance, the ServerRestarter requires the RestartManager plugin to have `enabled=true` or else it cannot function. And likewise, ServerRestarter requires the Discord plugin to be enabled or it cannot send discord messages to your discord server.
 
