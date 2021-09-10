@@ -14,4 +14,19 @@
 ***
 
 - **Q>** I can't join my own server and I'm playing on the same computer I'm hosting my server on.
-- A> Conan Exiles requires you to set your MULTIHOME for your server to your local IP address. Server thrall attempts to do this for you, but it may be failing depending on your computers network configuration. Check the logs when serverthrall starts the server to see if the IP matche your computers. If not, use the multihome config option documented below to override the setting to the correct ip address.
+- A> Conan Exiles requires you to set your MULTIHOME for your server to your local IP address. Server thrall attempts to do this for you, but it may be failing depending on your computers network configuration. Check the logs when serverthrall starts the server to see if the IP matches your computers. If not, use the multihome config option documented below to override the setting to the correct ip address.
+
+***
+
+- **Q>** Conan Exiles server won't launch even without ServerThrall
+- A> This can be an issue with OpenSSL. Try this at your own risk.
+ 1. Open File Explorer
+ 1. Right Click on "This PC"
+ 1. Choose Properties
+ 1. Select Advanced System Settings
+ 1. Select New under System Variables
+ 1. Enter the following:
+    * Variable name: "OPENSSL_ia32cap"
+    * Variable value: ~0x200000200000000
+ 1. Click Okay
+***
